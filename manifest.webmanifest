@@ -1,0 +1,23 @@
+{
+  "id": "./",
+  "name": "ラーメンロード",
+  "short_name": "ラーメンロード",
+  "lang": "ja",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "theme_color": "#a83124",
+  "background_color": "#f5eee2",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
