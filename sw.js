@@ -1,7 +1,7 @@
 'use strict';
 const ROOT=self.registration.scope;
 const PREFIX='ramen-road-static:'+ROOT+':';
-const CACHE=PREFIX+'v1.0';
+const CACHE=PREFIX+'v1.1.2';
 const FILES=['index.html','apple-touch-icon.png','icon-192.png','icon-512.png','manifest.webmanifest'].map(x=>new URL(x,ROOT).href);
 const INDEX=FILES[0];
 self.addEventListener('install',e=>e.waitUntil(caches.open(CACHE).then(c=>c.addAll(FILES))));
